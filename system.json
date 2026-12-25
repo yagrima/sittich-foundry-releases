@@ -2,104 +2,37 @@
   "id": "sr7",
   "title": "Shadowrun 7th Edition",
   "description": "Shadowrun 7th Edition game system (SR7). Values only in standard compendia; descriptions only in premium packs.",
-  "version": "0.1.0.1",
+  "version": "0.1.0.2",
   "manifest": "https://github.com/yagrima/sittich-foundry-releases/releases/latest/download/system.json",
-  "download": "https://github.com/yagrima/sittich-foundry-releases/releases/latest/download/sr7-0.1.0.1.zip",
-  "authors": [
-    {
-      "name": "SR7 Team"
-    }
-  ],
-  "compatibility": {
-    "minimum": "14",
-    "verified": "14",
-    "maximum": "14"
-  },
-  "esmodules": [
-    "dist/main.js"
-  ],
-  "styles": [
-    "styles/system.css"
-  ],
+  "download": "https://github.com/yagrima/sittich-foundry-releases/releases/latest/download/sr7-0.1.0.2.zip",
+  "authors": [{ "name": "SR7 Team" }],
+  "compatibility": { "minimum": "14", "verified": "14", "maximum": "14" },
+  "esmodules": ["dist/main.js"],
+  "styles": ["styles/system.css"],
   "documentTypes": {
     "Actor": {
-      "player": {
-        "htmlFields": [
-          "description"
-        ]
-      },
-      "npc": {
-        "htmlFields": [
-          "description"
-        ]
-      },
-      "critter": {
-        "htmlFields": [
-          "description"
-        ]
-      },
-      "spirit": {
-        "htmlFields": [
-          "description"
-        ]
-      },
-      "sprite": {
-        "htmlFields": [
-          "description"
-        ]
-      },
-      "vehicle": {
-        "htmlFields": [
-          "description"
-        ]
-      },
-      "host": {
-        "htmlFields": [
-          "description"
-        ]
-      }
+      "player": { "htmlFields": ["description"] },
+      "npc": { "htmlFields": ["description"] },
+      "critter": { "htmlFields": ["description"] },
+      "spirit": { "htmlFields": ["description"] },
+      "sprite": { "htmlFields": ["description"] },
+      "vehicle": { "htmlFields": ["description"] },
+      "host": { "htmlFields": ["description"] }
     },
     "Item": {
-      "skill": {},
-      "quality": {},
-      "spell": {},
-      "ritual": {},
-      "metamagic": {},
-      "focus": {},
-      "adeptPower": {},
-      "complexForm": {},
-      "spritePower": {},
-      "critterPower": {},
-      "gear": {},
-      "weapon": {},
-      "armor": {},
-      "cyberware": {},
-      "program": {},
-      "autosoft": {},
-      "lattice": {},
-      "contact": {},
-      "lifestyle": {},
-      "sin": {},
-      "preparation": {},
-      "echo": {}
+      "skill": {}, "quality": {}, "spell": {}, "ritual": {},
+      "metamagic": {}, "focus": {}, "adeptPower": {},
+      "complexForm": {}, "spritePower": {}, "critterPower": {},
+      "gear": {}, "weapon": {}, "armor": {}, "cyberware": {},
+      "program": {}, "autosoft": {}, "lattice": {}, "contact": {},
+      "lifestyle": {}, "sin": {}, "preparation": {}, "echo": {}
     }
   },
   "languages": [
-    {
-      "lang": "de",
-      "name": "Deutsch",
-      "path": "lang/de.json"
-    },
-    {
-      "lang": "en",
-      "name": "English",
-      "path": "lang/en.json"
-    }
+    { "lang": "de", "name": "Deutsch", "path": "lang/de.json" },
+    { "lang": "en", "name": "English", "path": "lang/en.json" }
   ],
-  "grid": {
-    "distance": 1,
-    "units": "Meter"
-  },
+  "grid": { "distance": 1, "units": "Meter" },
   "packs": [
     {
       "name": "sr7-skills",
